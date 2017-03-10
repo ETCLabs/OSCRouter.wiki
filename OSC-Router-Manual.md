@@ -57,7 +57,7 @@ Check out the OSCRouter documentation for more amazing features, and for more in
 
 **"*"** - Used for denoting an incoming variable that will be passed to outgoing by %
 
-**"%6"**  - means "the 6th thing of the input string". if you input "eos/out/event/cue/1/*", %3 equals event. if with the same input string you use %8 you will get an error (just like the one you got) because it can't take the 8th object...
+**"%6"**  - means "the 6th thing of the input string". if you input "eos/out/event/cue/1/*", %3 equals event. if with the same input string you use %8 you will get an error (Unable to remap / invalid replacement) because it can't take the 8th object...
 
 ## Extras
 
