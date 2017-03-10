@@ -1,3 +1,5 @@
+
+***
 # Welcome to the OSCRouter wiki!
 
 ## Basic Guide to Setting up OSCRouter
@@ -38,6 +40,24 @@ Check out the OSCRouter documentation for more amazing features, and for more in
 
 ![](https://community.etcconnect.com/cfs-file/__key/communityserver-discussions-components-files/158/success.png)
 
-## List of Common Strings & Commands
+## List of Common Strings & Path Commands
 
-%6 means "the 6th thing of the input string". if you input "eos/out/event/cue/1/*", %3 equals event. if with the same input string you use %8 you will get an error (just like the one you got) because it can't take the 8th object...
+### Incoming Path
+
+/eos/out/active/cue/XX/* - The asterisk denoted the cue number that will be passed on the the **outgoing** Path. XX is your cue list, typically 1.
+
+### Outgoing Path
+
+/eos/cue/XX/YY/fire - 
+
+### Symbols
+
+***** - Used for denoting an incoming variable that will be passed to outgoing by %
+
+**%6**  - means "the 6th thing of the input string". if you input "eos/out/event/cue/1/*", %3 equals event. if with the same input string you use %8 you will get an error (just like the one you got) because it can't take the 8th object...
+
+## Extras
+
+Here are some other examples that Chris made to show the things that OSCRouter can do:
+
+![](https://community.etcconnect.com/cfs-file/__key/communityserver-discussions-components-files/158/image001.png)
