@@ -45,11 +45,13 @@ Check out the OSCRouter documentation for more amazing features, and for more in
 
 ### Incoming Path
 
-**"/eos/out/active/cue/XX/*"** - The asterisk denoted the cue number that will be passed on the the outgoing Path. XX is your cue list, typically 1.
+* /eos/out/active/cue/XX/* - The asterisk denoted the cue number that will be passed on the the outgoing Path. XX is your cue list, typically 1
+* /cue/*/start - Received from Q Lab
 
 ### Outgoing Path
 
-**"/eos/cue/XX/YY/fire"** - Sent to the Lighting Console to fire cues. XX is cue list, typically 1. YY is the Cue you intend to fire.
+* /cue/%6/start - Sent to Q Lab, see note about "%6"
+* /eos/cue/XX/YY/fire - Sent to the Lighting Console to fire cues. XX is cue list, typically 1. YY is the Cue you intend to fire
 
 ### Symbols
 
