@@ -3,6 +3,7 @@
 # Welcome to the OSCRouter wiki!
 
 ## Basic Guide to Setting up OSCRouter
+_By Paul Toben_
 
 With the release of 2.3, it is now possible to trigger Qlab cues using a protocol called OSC.  OSC is like MIDI Show control, except way more awesome, and it runs on modern networking protocols like TCP or UDP.  That means you can ditch the MIDI gear, and just connect your Qlab computer to your Eos lighting network.  
 
